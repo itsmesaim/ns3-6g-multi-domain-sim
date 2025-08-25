@@ -47,23 +47,6 @@ int main(int argc, char* argv[]) {
   NodeContainer iotHosts; iotHosts.Create(2);
   Ptr<Node> iotGw = CreateObject<Node>();
 
-  // // Install internet stack
-  // InternetStackHelper stack;
-  // stack.Install(core);
-  // stack.Install(homeGw);   stack.Install(homeHosts);
-  // stack.Install(officeGw); stack.Install(officeHosts);
-  // stack.Install(uniGw);    stack.Install(uniHosts);
-  // stack.Install(iotGw);    stack.Install(iotHosts);
-
-  // Helpers
-  // CsmaHelper csma;
-  // csma.SetChannelAttribute("DataRate", DataRateValue(DataRate("1000Mbps")));
-  // csma.SetChannelAttribute("Delay", TimeValue(MilliSeconds(0.5)));
-
-  // PointToPointHelper p2p;
-  // p2p.SetDeviceAttribute("DataRate", StringValue("20Mbps"));
-  // p2p.SetChannelAttribute("Delay", StringValue("1ms"));
-
   // Install internet stack
   InternetStackHelper stack;
   stack.Install(core);
@@ -80,24 +63,6 @@ int main(int argc, char* argv[]) {
   PointToPointHelper p2p;
   p2p.SetDeviceAttribute("DataRate", StringValue("50Mbps"));
   p2p.SetChannelAttribute("Delay", StringValue("2ms"));
-
-
-  // Install internet stack
-  // InternetStackHelper stack;
-  // stack.Install(core);
-  // stack.Install(homeGw);   stack.Install(homeHosts);
-  // stack.Install(officeGw); stack.Install(officeHosts);
-  // stack.Install(uniGw);    stack.Install(uniHosts);
-  // stack.Install(iotGw);    stack.Install(iotHosts);
-
-  //  Helpers
-  // CsmaHelper csma;
-  // csma.SetChannelAttribute("DataRate", DataRateValue(DataRate("500Mbps")));
-  // csma.SetChannelAttribute("Delay", TimeValue(MilliSeconds(0.6)));
-
-  // PointToPointHelper p2p;
-  // p2p.SetDeviceAttribute("DataRate", StringValue("50Mbps"));
-  // p2p.SetChannelAttribute("Delay", StringValue("3ms"));
 
   // ---- Build LANs (CSMA) ----
   // Home LAN
